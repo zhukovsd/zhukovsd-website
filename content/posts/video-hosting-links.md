@@ -10,7 +10,11 @@ tags: ["YouTube"]
 
 Список всех видео с [YouTube канала](https://www.youtube.com/@zhukovsd_it_mentor) по плейлистам с перезаливами на [VK Video](https://vkvideo.ru/@zhukovsd_it_mentor) для тех, у кого проблемы с доступом к YouTube.
 
-Обновлено 15 октября 2026.
+Обновлено 08 декабря 2026.
+
+## 🤝 Менторство
+
+- **Внутрянка менторства по трудоустройству** - [YouTube](https://www.youtube.com/live/yuXCFFmGGoQ)
 
 ## 🎓 Лекции
 
