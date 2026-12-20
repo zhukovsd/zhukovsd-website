@@ -33,4 +33,32 @@ https://youtube.com/live/yuXCFFmGGoQ?feature=share
 
 {{< youtube yuXCFFmGGoQ >}}
 
+### Таймкоды
+
+[00:00](https://youtu.be/yuXCFFmGGoQ?t=0) — Начало  
+[00:48](https://youtu.be/yuXCFFmGGoQ?t=48) — Для кого это видео  
+[02:13](https://youtu.be/yuXCFFmGGoQ?t=133) — Содержимое видео  
+[03:35](https://youtu.be/yuXCFFmGGoQ?t=215) — Статистика  
+[09:40](https://youtu.be/yuXCFFmGGoQ?t=580) — План действий  
+[10:20](https://youtu.be/yuXCFFmGGoQ?t=620) — Легенда - задачи легенды, как пишем (План действий)  
+[18:11](https://youtu.be/yuXCFFmGGoQ?t=1091) — Легенда - основные разделы и подходы к написанию (План действий)  
+[27:45](https://youtu.be/yuXCFFmGGoQ?t=1665) — Легенда - рутина по написанию и материалы в помощь (План действий)  
+[33:29](https://youtu.be/yuXCFFmGGoQ?t=2009) — Нюансы валютных удаленок (План действий)  
+[35:15](https://youtu.be/yuXCFFmGGoQ?t=2115) — Моки - чек-лист, материалы, как готовиться (План действий)  
+[39:54](https://youtu.be/yuXCFFmGGoQ?t=2394) — Резюме (План действий)  
+[42:20](https://youtu.be/yuXCFFmGGoQ?t=2540) — Выход на рынок - отклики->скрининги->собесы (План действий)  
+[46:40](https://youtu.be/yuXCFFmGGoQ?t=2800) — Чат с ветками (Материалы)  
+[48:49](https://youtu.be/yuXCFFmGGoQ?t=2929) — Коллекция собеседований (Материалы)  
+[52:01](https://youtu.be/yuXCFFmGGoQ?t=3121) — Методички (Материалы)  
+[54:52](https://youtu.be/yuXCFFmGGoQ?t=3292) — AI поиск - пример 1 (Материалы)  
+[57:05](https://youtu.be/yuXCFFmGGoQ?t=3425) — AI поиск - пример 2 (Материалы)  
+[57:42](https://youtu.be/yuXCFFmGGoQ?t=3462) — AI поиск - пример 3 (Материалы)  
+[58:25](https://youtu.be/yuXCFFmGGoQ?t=3505) — Лекции, воркшопы и статьи (Материалы)  
+[01:01:06](https://youtu.be/yuXCFFmGGoQ?t=3666) — Активности менторства  
+[01:02:56](https://youtu.be/yuXCFFmGGoQ?t=3776) — Испытательный срок и поддержка на нем (Поддержка)  
+[01:07:29](https://youtu.be/yuXCFFmGGoQ?t=4049) — Команда (Поддержка)  
+[01:11:10](https://youtu.be/yuXCFFmGGoQ?t=4270) — Требования и условия  
+[01:14:45](https://youtu.be/yuXCFFmGGoQ?t=4485) — Как связаться; обратная связь на меня  
+[01:18:40](https://youtu.be/yuXCFFmGGoQ?t=4720) — Ответы на вопросы  
+
 {{< tags >}}
